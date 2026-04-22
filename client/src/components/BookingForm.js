@@ -29,7 +29,7 @@ function BookingForm({ selectedRoom }) {
     };
 
     try {
-      await axios.post("http://localhost:5000/api/bookings", bookingData);
+      await axios.post("http://localhost:50000/api/bookings", bookingData);
       alert("✅ Booking Successful");
     } catch (err) {
       alert(err.response?.data?.message || "❌ Error");

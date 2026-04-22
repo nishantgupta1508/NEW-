@@ -14,7 +14,7 @@ function Register({ setShowLogin,setShowRegister }) {
 
   const handleRegister = async () => {
     try {
-      await axios.post("http://localhost:5000/api/auth/register", form);
+      await axios.post("http://localhost:50000/api/auth/register", form);
       alert("✅ Registered successfully");
 
       // switch to login

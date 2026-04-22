@@ -9,7 +9,7 @@ function BookingList() {
   const fetchBookings = async () => {
     try {
       const res = await axios.get(
-        `http://localhost:5000/api/bookings/user/${userId}`
+        `http://localhost:50000/api/bookings/user/${userId}`
       );
       setBookings(res.data);
     } catch (err) {
@@ -19,7 +19,7 @@ function BookingList() {
 
   const cancelBooking = async (id) => {
     try {
-      await axios.delete(`http://localhost:5000/api/bookings/${id}`);
+      await axios.delete(`http://localhost:50000/api/bookings/${id}`);
       fetchBookings();
     } catch (err) {
       console.log(err);

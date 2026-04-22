@@ -10,7 +10,7 @@ function RoomList({ setSelectedRoom }) {
 
   const fetchRooms = async () => {
     try {
-      const res = await axios.get("http://localhost:5000/api/rooms");
+      const res = await axios.get("http://localhost:50000/api/rooms");
       setRooms(res.data);
     } catch (err) {
       console.log(err);
